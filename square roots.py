@@ -1,0 +1,4 @@
+number=int(input("Enter a number:"))
+result= number **0.5
+
+print("The square root of", number, "is ", result)
